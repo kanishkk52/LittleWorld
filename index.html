@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f8eee9">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="A little world made with love, just for you.">
+  <title>A little world for you</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="js/app.js" type="module"></script>
+</head>
+<body>
+  <header class="masthead">
+    <a class="wordmark" href="#home"><span aria-hidden="true">♡</span> with love, Kanishk</a>
+    <button class="sound-button" id="sound" type="button" aria-pressed="false">Sound off <span aria-hidden="true">♪</span></button>
+  </header>
+  <main id="home">
+    <section class="welcome" aria-labelledby="hello">
+      <div class="floating-flower flower-left" aria-hidden="true">✿</div>
+      <div class="floating-flower flower-right" aria-hidden="true">✿</div>
+      <p class="eyebrow">FOR MY FAVORITE PERSON</p>
+      <h1 id="hello">A little world,<br><em>just for you.</em></h1>
+      <p class="welcome-copy">I’m sorry I made you cry, love. You deserve my time and attention.<br class="wide-only"> I made you a little place to play, make a mess, and feel loved.</p>
+      <button class="letter-link" data-letter type="button"><span aria-hidden="true">♡</span> There’s a letter for you, too</button>
+    </section>
+
+    <section class="playground" aria-labelledby="play-heading">
+      <div class="section-heading"><h2 id="play-heading">What shall we do first?</h2><span>Take your sweet time.</span></div>
+      <div class="activity-grid">
+        <button class="activity-card garden-card" data-activity="lilies" type="button">
+          <span class="card-art"><img src="lilies.webp" alt="Pink lilies" width="640" height="640"><span class="card-sticker" aria-hidden="true">for you ♡</span><span class="completed-mark" aria-hidden="true">Made with love</span></span>
+          <span class="card-body"><span class="card-title">Your tiny flower shop</span><span class="card-description">Grow, pick & wrap a lily bouquet.</span><span class="card-action">Let’s grow something <span aria-hidden="true">✿</span></span></span>
+        </button>
+        <button class="activity-card mango-card" data-activity="mango" type="button">
+          <span class="card-art"><img src="mango.webp" alt="Green raw mango and slices" width="640" height="640"><span class="card-sticker" aria-hidden="true">extra khatta!</span><span class="completed-mark" aria-hidden="true">Made with love</span></span>
+          <span class="card-body"><span class="card-title">The khatta corner</span><span class="card-description">Slice it, spice it, sneak a bite.</span><span class="card-action">A little sour adventure <span aria-hidden="true">✦</span></span></span>
+        </button>
+        <button class="activity-card waffle-card" data-activity="waffles" type="button">
+          <span class="card-art"><img src="waffles.webp" alt="Golden waffles on a plate" width="640" height="640"><span class="card-sticker" aria-hidden="true">chef’s kiss</span><span class="completed-mark" aria-hidden="true">Made with love</span></span>
+          <span class="card-body"><span class="card-title">Your waffle atelier</span><span class="card-description">Draw in syrup. Go wild with toppings.</span><span class="card-action">Make something sweet <span aria-hidden="true">♡</span></span></span>
+        </button>
+        <button class="activity-card maggi-card" data-activity="maggi" type="button">
+          <span class="card-art"><img src="maggi.webp" alt="A warm bowl of noodles" width="640" height="640"><span class="card-sticker" aria-hidden="true">a warm hug</span><span class="completed-mark" aria-hidden="true">Made with love</span></span>
+          <span class="card-body"><span class="card-title">Our little Maggi kitchen</span><span class="card-description">Tear, tumble, stir & slurp.</span><span class="card-action">Put the kettle on <span aria-hidden="true">≈</span></span></span>
+        </button>
+      </div>
+    </section>
+
+    <section class="picnic" id="picnic" aria-labelledby="picnic-heading">
+      <div class="picnic-heading"><span class="picnic-heart" aria-hidden="true">♡</span><div><h2 id="picnic-heading">A tiny picnic for us</h2><p id="picnic-status">Your creations will find a home here.</p></div></div>
+      <div class="picnic-table" id="picnic-table" aria-label="Your picnic creations">
+        <div class="picnic-place" data-keepsake="lilies"><span>✿</span><p>Your flowers</p></div>
+        <div class="picnic-place" data-keepsake="mango"><span>◒</span><p>Something khatta</p></div>
+        <div class="picnic-place" data-keepsake="waffles"><span>♡</span><p>Something sweet</p></div>
+        <div class="picnic-place" data-keepsake="maggi"><span>≈</span><p>Something warm</p></div>
+      </div>
+      <div class="picnic-finale" id="picnic-finale" hidden>
+        <p>I’ll bring the food. And all of my attention.</p>
+        <button class="primary" id="hug" type="button">One little hug?</button>
+        <p class="hug-message" id="hug-message" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+  <footer>Made for you, with a whole lot of love. <span aria-hidden="true">♡</span></footer>
+
+  <dialog id="workshop" class="workshop" aria-labelledby="workshop-title">
+    <div class="workshop-top"><button class="quiet-button" id="leave-workshop" type="button">Close</button><span id="workshop-label">Made for you</span><button class="quiet-button" id="restart" type="button">Start over</button></div>
+    <div class="workshop-body">
+      <div class="scene-column"><div class="scene-wrap"><canvas id="scene" width="480" height="480" aria-label="Interactive activity. You can also use the buttons below." tabindex="0"></canvas><span class="scene-caption" id="scene-caption" aria-hidden="true"></span></div></div>
+      <div class="workshop-copy"><div class="step-track" id="steps" aria-label="Activity steps"></div><h2 id="workshop-title"></h2><p class="instruction" id="instruction"></p><div class="toolbox" id="toolbox"></div><p class="feedback" id="feedback" aria-live="polite"></p><div class="workshop-actions" id="workshop-actions"></div><p class="gesture-help" id="gesture-help"></p></div>
+    </div>
+  </dialog>
+
+  <dialog id="letter" class="letter-dialog" aria-labelledby="letter-title">
+    <button class="close-letter" id="close-letter" aria-label="Close letter" type="button">×</button>
+    <span class="letter-heart" aria-hidden="true">♡</span>
+    <h2 id="letter-title">Hey, my love.</h2>
+    <p>I’m sorry for the times I made you feel like you were asking for too much when you only wanted my time. I hurt you, and I’m sorry I made you cry.</p>
+    <p>I love hearing about your day, your random thoughts, and all the little things that make you, you. I want my actions to show you how much you matter to me.</p>
+    <p>I’ll make time for us, and tell you when I’m caught up. When something hurts, I want to slow down and really listen.</p>
+    <p>I wish I could hold you right now , god knows how long it has been that I haven't felt your warmth. I really miss you.</p>
+    <p class="signature">I love you.<br>♡</p>
+  </dialog>
+  <div id="hug-overlay" class="hug-overlay" hidden aria-hidden="true"><span>♡</span></div>
+</body>
+</html>
